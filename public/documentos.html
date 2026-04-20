@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Descargas</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #6b595f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Contenedor Principal */
+        .card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h1 {
+            color: #1a73e8;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        p {
+            color: #5f6368;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        /* Contenedor de Botones */
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Estilo Base de Botones */
+        .btn {
+            text-decoration: none;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: transform 0.2s, filter 0.2s;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        /* Colores Específicos */
+        .btn-blue {
+            background-color: #486694;
+        }
+
+        .btn-green {
+            background-color: #77c482;
+        }
+
+        .btn-dark {
+            background-color: #6e7d8d;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Centro de Descargas</h1>
+        <p>Haz clic en los botones para obtener tus archivos PDF.</p>
+
+        <div class="button-container">
+            <a href="documentos/comandos.pdf" download="documentos/comandos.pdf" class="btn btn-blue">Comandos Básicos de React</a>
+            <a href="documentos/iso.pdf" download="documentos/iso.pdf" class="btn btn-green">ISO / Estandar IEEE</a>
+            <a href="documentos/requerimientos.pdf" download="documentos/requerimientos.pdf" class="btn btn-dark">Requerimientos Funcionales y No Funcionales</a>
+            <a href="documentos/sha_256.pdf" download="documentos/sha256.pdf" class="btn btn-dark">Código Python Algoritmo SHA-256</a>
+            <a href="./index.html" class="btn btn-dark">Regresar al Proyecto Principal</a>
+        </div>
+    </div>
+
+</body>
+</html>
